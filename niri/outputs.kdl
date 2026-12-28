@@ -1,0 +1,15 @@
+output "SKYDATA S.P.A. F27G51Q Pro 0x00000016" {
+    mode "2560x1440@180.001"
+
+}
+
+output "HKC OVERSEAS LIMITED X41 0000000000001" {
+    mode "1920x1080@180.000"
+}
+
+output "eDP-1" {
+    mode "1920x1080@120.030"
+    scale 1
+    transform "normal"
+    position x=0 y=0
+}

@@ -1,0 +1,14 @@
+*
+!.gitignore
+
+!fish/
+!fish/**
+
+!starship.toml
+!alacritty.toml
+
+!niri/
+!niri/**
+
+!noctalia/
+!noctalia/**

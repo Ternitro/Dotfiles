@@ -1,0 +1,26 @@
+[font]
+size = 14
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Italic"
+
+[window]
+opacity = 0.9
+dynamic_padding = true
+
+[window.padding]
+x = 10
+y = 0
+
+[terminal.shell]
+program = "fish"
+args = ["-l"]

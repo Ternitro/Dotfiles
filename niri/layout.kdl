@@ -1,0 +1,65 @@
+layout {
+    gaps 8
+    center-focused-column "on-overflow"
+    always-center-single-column
+    default-column-display "normal"
+    background-color "#1e1e2e"
+
+    preset-column-widths {
+        proportion 0.33333
+        proportion 0.5
+        proportion 0.66667
+    }
+
+    default-column-width { proportion 0.5; }
+
+    focus-ring {
+        off
+        width 2
+        active-color "#89b4fa"
+        inactive-color "#45475a"
+        active-gradient from="#89b4fa" to="#b4befe" angle=45
+    }
+
+    border {
+        on
+        width 3
+        active-color "#cba6f7"
+        inactive-color "#373737"
+        active-gradient from="#373737" to="#cba6f7" angle=50
+    }
+
+    shadow {
+        on
+        softness 16
+        spread 3
+        offset x=0 y=3
+        color "#00000050"
+    }
+
+    tab-indicator {
+        on
+        hide-when-single-tab
+        place-within-column
+        gap 3
+        width 2
+        length total-proportion=1.0
+        position "right"
+        gaps-between-tabs 2
+        corner-radius 4
+        active-color "#89b4fa"
+        inactive-color "#6c7086"
+    }
+
+    insert-hint {
+        on
+        color "#89b4fa80"
+    }
+
+    struts {
+        left 5
+        right 5
+        top 5
+        bottom 5
+    }
+}
